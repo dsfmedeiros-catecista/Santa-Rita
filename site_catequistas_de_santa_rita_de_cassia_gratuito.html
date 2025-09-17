@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catequistas de Santa Rita de Cássia</title>
+  <meta name="description" content="Página gratuita para catequistas: passagens bíblicas do dia, vida dos santos, encontros de catequese e materiais." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind via CDN para layout rápido e responsivo -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{ --brand:#7c3aed; --brand2:#6d28d9; }
+    body{ font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; }
+    .gradient{
+      background: radial-gradient(1200px 600px at 80% -20%, rgba(124,58,237,.15), transparent),
+                  radial-gradient(900px 500px at -10% 10%, rgba(79,70,229,.12), transparent),
+                  linear-gradient(180deg, #ffffff 0%, #faf9ff 60%, #ffffff 100%);
+    }
+    .card{ border-radius:1rem; box-shadow:0 10px 25px rgba(0,0,0,.05); }
+  </style>
+</head>
+<body class="text-slate-800 gradient">
+  <!-- Topbar -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/75 border-b border-slate-200/60">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-violet-600 text-white font-bold">SR</span>
+        <div class="leading-tight">
+          <h1 class="text-base sm:text-lg font-bold">Catequistas de Santa Rita de Cássia</h1>
+          <p class="text-xs text-slate-500">"Fazei tudo por amor."</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#passagens" class="hover:text-violet-700">Passagens do Dia</a>
+        <a href="#santos" class="hover:text-violet-700">Vida dos Santos</a>
+        <a href="#encontros" class="hover:text-violet-700">Encontros</a>
+        <a href="#materiais" class="hover:text-violet-700">Materiais</a>
+        <a href="#contato" class="hover:text-violet-700">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="max-w-6xl mx-auto px-4 pt-10 pb-6 sm:pt-16 sm:pb-10">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Bem-vindos ao <span class="text-violet-700">serviço</span> dos catequistas</h2>
+        <p class="mt-4 text-slate-600 leading-relaxed">Aqui você encontra as <strong>passagens bíblicas do dia</strong>, histórias da <strong>vida dos santos</strong>, agenda dos <strong>encontros de catequese</strong> e materiais para a formação. O site é gratuito e fácil de atualizar.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#passagens" class="px-4 py-2 rounded-xl bg-violet-600 text-white font-medium hover:bg-violet-700">Ver passagens de hoje</a>
+          <a href="#encontros" class="px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-violet-300">Próximos encontros</a>
+        </div>
+      </div>
+      <div class="card p-6 bg-white">
+        <blockquote class="text-xl leading-relaxed">
+          “Ide por todo o mundo e pregai o Evangelho a toda criatura.”
+        </blockquote>
+        <div class="mt-3 text-sm text-slate-500">Mc 16,15</div>
+        <img class="mt-6 rounded-xl" src="https://images.unsplash.com/photo-1604881980720-37334f67e0c8?q=80&w=1600&auto=format&fit=crop" alt="Rosário sobre a Bíblia"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Passagens do Dia -->
+  <section id="passagens" class="max-w-6xl mx-auto px-4 py-10">
+    <h3 class="text-2xl font-bold">📖 Passagens bíblicas do dia</h3>
+    <p class="mt-2 text-slate-600">Um trecho para oração pessoal e partilha nos encontros. (Você pode editar a lista no código facilmente.)</p>
+
+    <div id="verso-hoje" class="card bg-white p-6 mt-6">
+      <div class="text-sm text-slate-500" id="verso-ref"></div>
+      <p class="mt-2 text-lg leading-relaxed" id="verso-texto"></p>
+      <div class="mt-3 text-xs text-slate-400">Sugestão automática. Substitua pela liturgia diária se desejar.</div>
+      <div class="mt-4">
+        <a href="https://liturgia.cnbb.org.br/" target="_blank" class="text-violet-700 underline">Ver liturgia diária (CNBB)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vida dos Santos -->
+  <section id="santos" class="max-w-6xl mx-auto px-4 py-10">
+    <h3 class="text-2xl font-bold">🌟 Vida dos Santos</h3>
+    <p class="mt-2 text-slate-600">Exemplos de santidade para inspirar nossos catequizandos. Clique em “Leia mais” para detalhes e fontes.</p>
+
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
+      <!-- Santa Rita de Cássia -->
+      <article class="card bg-white p-6">
+        <h4 class="text-lg font-semibold">Santa Rita de Cássia</h4>
+        <p class="mt-2 text-sm text-slate-600">Conhecida como a santa das causas impossíveis (séc. XIV–XV). Esposa, mãe e depois religiosa, testemunhou perdão e perseverança.</p>
+        <a class="mt-3 inline-block text-violet-700 underline" href="https://pt.wikipedia.org/wiki/Rita_de_C%C3%A1ssia" target="_blank">Leia mais</a>
+      </article>
+      <!-- São Francisco de Assis -->
+      <article class="card bg-white p-6">
+        <h4 class="text-lg font-semibold">São Francisco de Assis</h4>
+        <p class="mt-2 text-sm text-slate-600">Fundador dos Frades Menores (séc. XIII), exemplo de pobreza evangélica e amor à criação.</p>
+        <a class="mt-3 inline-block text-violet-700 underline" href="https://pt.wikipedia.org/wiki/Francisco_de_Assis" target="_blank">Leia mais</a>
+      </article>
+      <!-- Santo Agostinho -->
+      <article class="card bg-white p-6">
+        <h4 class="text-lg font-semibold">Santo Agostinho</h4>
+        <p class="mt-2 text-sm text-slate-600">Bispo e doutor da Igreja (séc. IV–V), autor das <em>Confissões</em> e da <em>Cidade de Deus</em>; buscou incansavelmente a Verdade.</p>
+        <a class="mt-3 inline-block text-violet-700 underline" href="https://pt.wikipedia.org/wiki/Agostinho_de_Hipona" target="_blank">Leia mais</a>
+      </article>
+    </div>
+
+    <!-- Como adicionar mais santos -->
+    <details class="mt-6 bg-white/60 p-4 rounded-xl border border-slate-200">
+      <summary class="cursor-pointer font-medium">Como adicionar mais santos</summary>
+      <p class="mt-2 text-sm text-slate-600">Duplique um dos cartões acima no código (entre &lt;article&gt;...&lt;/article&gt;) e troque o título, texto e link.</p>
+    </details>
+  </section>
+
+  <!-- Encontros de Catequese -->
+  <section id="encontros" class="max-w-6xl mx-auto px-4 py-10">
+    <h3 class="text-2xl font-bold">📅 Encontros de Catequese</h3>
+    <p class="mt-2 text-slate-600">Agenda dos próximos encontros. Edite a tabela abaixo no próprio site (dados estão no código em <code>AGENDA</code>).</p>
+
+    <div class="mt-6 card bg-white p-0 overflow-hidden">
+      <table class="min-w-full text-sm">
+        <thead class="bg-slate-50 text-slate-600">
+          <tr>
+            <th class="text-left px-4 py-3">Data</th>
+            <th class="text-left px-4 py-3">Hora</th>
+            <th class="text-left px-4 py-3">Turma</th>
+            <th class="text-left px-4 py-3">Tema</th>
+            <th class="text-left px-4 py-3">Local</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-agenda"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Materiais -->
+  <section id="materiais" class="max-w-6xl mx-auto px-4 py-10">
+    <h3 class="text-2xl font-bold">📚 Materiais para Catequistas</h3>
+    <p class="mt-2 text-slate-600">Modelos de encontros, subsídios e dinâmicas. Substitua os links pelo seu Google Drive/OneDrive.</p>
+
+    <ul class="mt-4 grid md:grid-cols-2 gap-3">
+      <li class="card bg-white p-4"><a class="underline text-violet-700" href="#" target="_blank">Plano de encontro (modelo .docx)</a></li>
+      <li class="card bg-white p-4"><a class="underline text-violet-700" href="#" target="_blank">Dinâmicas para Crisma (PDF)</a></li>
+      <li class="card bg-white p-4"><a class="underline text-violet-700" href="#" target="_blank">Catequese Infantil – Atividades (pasta)</a></li>
+      <li class="card bg-white p-4"><a class="underline text-violet-700" href="#" target="_blank">Músicas Litúrgicas (playlist)</a></li>
+    </ul>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="max-w-6xl mx-auto px-4 py-10">
+    <h3 class="text-2xl font-bold">📬 Contato da Pastoral</h3>
+    <p class="mt-2 text-slate-600">Use este formulário para dúvidas, pedidos de oração ou inscrições.</p>
+
+    <form class="card bg-white p-6 max-w-xl" onsubmit="enviarContato(event)">
+      <div class="grid gap-4">
+        <label class="block">
+          <span class="text-sm text-slate-600">Nome</span>
+          <input required class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-violet-500" />
+        </label>
+        <label class="block">
+          <span class="text-sm text-slate-600">E-mail</span>
+          <input type="email" required class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-violet-500" />
+        </label>
+        <label class="block">
+          <span class="text-sm text-slate-600">Mensagem</span>
+          <textarea rows="4" required class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-violet-500"></textarea>
+        </label>
+        <button class="mt-2 px-4 py-2 rounded-xl bg-violet-600 text-white font-medium hover:bg-violet-700" type="submit">Enviar</button>
+        <p id="contato-status" class="text-sm text-green-700 hidden">Mensagem registrada! (Este é um demo local. Substitua pelo seu Formspree/Google Forms.)</p>
+      </div>
+    </form>
+  </section>
+
+  <footer class="border-t border-slate-200/60 bg-white/70">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-slate-600">
+      <div class="flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+        <p>© <span id="ano"></span> Catequistas de Santa Rita de Cássia. Feito com carinho pela pastoral.</p>
+        <p>Paróquia Santa Rita de Cássia • <span class="text-slate-500">Atualize com o endereço da sua comunidade</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dados e scripts -->
+  <script>
+    // ============== CONFIGURÁVEL PELOS CATEQUISTAS ==============
+    // 1) Versos pré-carregados: edite/adicione à vontade.
+    const VERSOS = [
+      {ref:"Sl 27,1", texto:"O Senhor é minha luz e minha salvação: a quem temerei?"},
+      {ref:"Jo 14,6", texto:"Eu sou o Caminho, a Verdade e a Vida."},
+      {ref:"Mt 5,9", texto:"Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus."},
+      {ref:"Fl 4,13", texto:"Tudo posso naquele que me fortalece."},
+      {ref:"Rm 12,12", texto:"Alegrem-se na esperança, sejam pacientes na tribulação e perseverem na oração."},
+      {ref:"1Jo 4,19", texto:"Nós amamos porque Ele nos amou primeiro."},
+      {ref:"Mt 7,7", texto:"Pedi e vos será dado; buscai e achareis; batei e vos será aberto."},
+      {ref:"Sl 23,1", texto:"O Senhor é meu pastor: nada me faltará."},
+      {ref:"Lc 1,38", texto:"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra."}
+    ];
+
+    // 2) Agenda de encontros: edite conforme sua realidade.
+    const AGENDA = [
+      {data:"2025-09-27", hora:"09:00", turma:"Catequese Infantil", tema:"Parábola do Semeador", local:"Salão Paroquial"},
+      {data:"2025-10-04", hora:"19:30", turma:"Crisma", tema:"Dons do Espírito Santo", local:"Sala 2"},
+      {data:"2025-10-11", hora:"09:00", turma:"Eucaristia", tema:"A Última Ceia", local:"Sala 1"},
+      {data:"2025-10-18", hora:"19:30", turma:"Juventude", tema:"Bem-aventuranças", local:"Capela"}
+    ];
+
+    // 3) Integração simples com Formspree (opcional):
+    // - Crie um formulário em https://formspree.io/ e troque a função enviarContato para um fetch POST.
+
+    // ============== LÓGICA ==============
+    function versoDoDia(){
+      const hoje = new Date();
+      const idx = (hoje.getFullYear()*hoje.getMonth()+hoje.getDate()) % VERSOS.length;
+      const v = VERSOS[idx];
+      document.getElementById('verso-ref').textContent = v.ref;
+      document.getElementById('verso-texto').textContent = '“' + v.texto + '”';
+    }
+
+    function preencherAgenda(){
+      const corpo = document.getElementById('tabela-agenda');
+      corpo.innerHTML = '';
+      // Ordena por data
+      const itens = [...AGENDA].sort((a,b)=>new Date(a.data)-new Date(b.data));
+      for (const ev of itens){
+        const tr = document.createElement('tr');
+        tr.className = 'border-t border-slate-100';
+        tr.innerHTML = `
+          <td class="px-4 py-3 whitespace-nowrap">${formatarData(ev.data)}</td>
+          <td class="px-4 py-3">${ev.hora}</td>
+          <td class="px-4 py-3">${ev.turma}</td>
+          <td class="px-4 py-3">${ev.tema}</td>
+          <td class="px-4 py-3">${ev.local}</td>
+        `;
+        corpo.appendChild(tr);
+      }
+    }
+
+    function formatarData(iso){
+      const d = new Date(iso);
+      return d.toLocaleDateString('pt-BR', {weekday:'short', day:'2-digit', month:'2-digit', year:'numeric'});
+    }
+
+    function enviarContato(e){
+      e.preventDefault();
+      // Demonstração local (não envia e-mail). Para produção, usar Formspree ou Google Forms.
+      document.getElementById('contato-status').classList.remove('hidden');
+      setTimeout(()=>document.getElementById('contato-status').classList.add('hidden'), 5000);
+      e.target.reset();
+    }
+
+    document.getElementById('ano').textContent = new Date().getFullYear();
+    versoDoDia();
+    preencherAgenda();
+  </script>
+</body>
+</html>
